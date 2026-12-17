@@ -1,0 +1,19 @@
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+import { getAuth } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+import { getDatabase } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAkTvfj1uvTlAV9-0PoDStSpwJFwQiLCX0",
+  authDomain: "smart-attendance-f6b06.firebaseapp.com",
+  databaseURL: "https://smart-attendance-f6b06-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "smart-attendance-f6b06",
+  storageBucket: "smart-attendance-f6b06.firebasestorage.app",
+  messagingSenderId: "1004187329893",
+  appId: "1:1004187329893:web:cf18b9843c4ada8f03ad8c"
+};
+
+const app = initializeApp(firebaseConfig);
+
+export const auth = getAuth(app);
+export const db = getDatabase(app);
